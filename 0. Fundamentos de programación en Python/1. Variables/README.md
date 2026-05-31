@@ -97,4 +97,4 @@ Para hacer comentarios en Python usamos el símbolo `#`. Los comentarios se usan
 ---
 
 > 🎉 Y por hoy ya estaria!!
-> Así que nada, un print("abrazote ;D") para ti!
+> Así que nada, un `print("abrazote ;D")` para ti!
